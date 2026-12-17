@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel
+.env*
+*.log
+.DS_Store
+next-env.d.ts
+
+# Error pages saved as fonts, never used by the site
+public/fonts/
